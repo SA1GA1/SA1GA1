@@ -1,5 +1,3 @@
-<img src="https://raw.githubusercontent.com/SA1GA1/SA1GA1/main/assets/header.gif" alt="GIF" width="100%" />
-
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=SA1GA1&amp;theme=vision-friendly-dark&amp;hide_border=false&amp;include_all_commits=true&amp;count_private=true" alt="GitHub statistics" height="150" />
   &nbsp;&nbsp;
